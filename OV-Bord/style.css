@@ -1,0 +1,70 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #eef2f7;
+    color: #222;
+}
+
+header {
+    background: #cb0505;
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+main {
+    max-width: 900px;
+    margin: 40px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.station-select {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.station-select input {
+    padding: 10px;
+    width: 60%;
+    font-size: 16px;
+}
+
+.station-select button {
+    padding: 10px 20px;
+    font-size: 16px;
+    margin-left: 10px;
+    background: #cb0505;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.results {
+    margin-top: 20px;
+}
+
+.departure {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+<a href="https://tikkie.me/pay/sq4jtk6bat3oht9btk8n" target="_blank" class="donate-button">
+    Doneer via Tikkie
+</a>
+
+<style>
+.donate-button {
+    background-color: #00a1e1;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 18px;
+    display: inline-block;
+    font-weight: bold;
+}
+.donate-button:hover {
+    background-color: #008ac0;
+}
+</style>

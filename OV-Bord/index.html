@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OV-Bord</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>OV-Bord</h1>
+        <p>Live OV vertrektijden voor heel Nederland. Voer een halte- of stationsnaam in, bijvoorbeeld Hof van Holland of Utrecht Centraal.</p>
+    </header>
+
+    <main>
+        <section class="station-select">
+            <h2>Kies een halte of station</h2>
+            <input id="stationInput" type="text" placeholder="Bijv. Hof van Holland of Utrecht Centraal">
+            <button onclick="loadDepartures()">Zoeken</button>
+        </section>
+
+        <section id="results" class="results">
+            <h2>Vertrektijden</h2>
+            <div id="departures">Voer een halte of station in om te beginnen.</div>
+        </section>
+
+        <a href="https://tikkie.me/pay/hmtb053hkdeuhka0lfu" target="_blank" class="donate-button">
+            Doneer via Tikkie
+        </a>
+    </main>
+
+    <footer>
+        <p>Gemaakt door Fedor Evers</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+    <style>
+        .donate-button {
+            background-color: #00a1e1;
+            color: white;
+            padding: 12px 20px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-size: 18px;
+            display: inline-block;
+            font-weight: bold;
+        }
+        .donate-button:hover {
+            background-color: #008ac0;
+        }
+    </style>
+</body>
+</html>
